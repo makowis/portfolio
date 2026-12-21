@@ -6513,7 +6513,7 @@ __metadata:
     prettier: "npm:^3.10.2"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    react-github-calendar: "npm:^5.0.9"
+    react-github-calendar: "npm:^5.0.12"
     typescript: "npm:@typescript/typescript6@^6.0.2"
   languageName: unknown
   linkType: soft
@@ -6635,15 +6635,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-activity-calendar@npm:^3.1.2":
-  version: 3.2.1
-  resolution: "react-activity-calendar@npm:3.2.1"
+"react-activity-calendar@npm:^3.2.5":
+  version: 3.2.6
+  resolution: "react-activity-calendar@npm:3.2.6"
   dependencies:
     "@floating-ui/react": "npm:^0.27.19"
     date-fns: "npm:^4.2.1"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
-  checksum: 10c0/48312b8fd7d861da890f5d3159898bfcad7ea82010542402f407583c15d093e799f2dff7d476f7a382d3e7bf13a3f064f231c878d85ff7eacddedfcccc930168
+  checksum: 10c0/8023a5bc80377753d8ed4d08dc514f5e1e28f721055c782d0a2d3d5369cb8124f1c939562383dd380acc00ae04ec237c7b6ae3a26ec6e1ea46fa2bde084f46e8
   languageName: node
   linkType: hard
 
@@ -6658,14 +6658,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-github-calendar@npm:^5.0.9":
-  version: 5.0.9
-  resolution: "react-github-calendar@npm:5.0.9"
+"react-github-calendar@npm:^5.0.12":
+  version: 5.0.12
+  resolution: "react-github-calendar@npm:5.0.12"
   dependencies:
-    react-activity-calendar: "npm:^3.1.2"
+    react-activity-calendar: "npm:^3.2.5"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
-  checksum: 10c0/2beada76838363a7cd22ae6e24e523de56a160f10760427357ebbf18b4bb9fbc7e0623c7f80f5e09dc17d9bc79e6aeb197e196d2c76a03c82e8e1cb12a7941ae
+  checksum: 10c0/7b78daf3acb7905cfa5c758ac327c07940283469ed02b1f3687ad17ace0a449f8f90093d3dfa594cbf912b3c7e25bd883e7b983dc5521b56eaaf44ba79a3d594
   languageName: node
   linkType: hard
 
